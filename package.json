@@ -32,13 +32,17 @@
     "gatsby"
   ],
   "license": "MIT",
+  "resolutions": {
+    "decompress": "file:vendor/decompress"
+  },
   "scripts": {
     "build": "gatsby build",
     "develop": "gatsby develop",
     "format": "prettier --write \"**/*.{js,jsx,json,md}\"",
     "start": "npm run develop",
     "serve": "gatsby serve",
-    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing \""
+    "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing \"",
+    "test:security": "node test/decompress-security.js"
   },
   "repository": {
     "type": "git",
